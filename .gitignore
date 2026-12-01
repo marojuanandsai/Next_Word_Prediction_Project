@@ -1,0 +1,10 @@
+
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.venv/
+venv/
+*.parquet
+.streamlit/secrets.toml
+.DS_Store
